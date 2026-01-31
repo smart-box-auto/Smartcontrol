@@ -1,0 +1,26 @@
+﻿# Ignora dependencias e builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+frontend/.env
+.DS_Store
+Thumbs.db
+
+# Vite
+frontend/.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/
+
+# Repo aninhado criado por engano
+/LABSMARTBOX/
